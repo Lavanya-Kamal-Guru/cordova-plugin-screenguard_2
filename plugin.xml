@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plugin id="cordova-plugin-screenguard" version="1.1.0"
+        xmlns="http://apache.org/cordova/ns/plugins/1.0"
+        xmlns:android="http://schemas.android.com/apk/res/android">
+  <name>ScreenGuard</name>
+  <description>Blocks screenshots/screen recording on sensitive screens</description>
+  <license>MIT</license>
+
+  <js-module src="www/screenguard.js" name="ScreenGuard">
+    <clobbers target="cordova.plugins.ScreenGuard" />
+  </js-module>
+
+  <platform name="android">
+    <config-file target="res/xml/config.xml" parent="/*">
+      <feature name="ScreenGuard">
+        <param name="android-package" value="com.screenguard.ScreenGuard" />
+      </feature>
+    </config-file>
+    <source-file src="src/android/ScreenGuard.java" target-dir="src/com/screenguard" />
+  </platform>
+
+  <platform name="ios">
+    <config-file target="config.xml" parent="/*">
+      <feature name="ScreenGuard">
+        <param name="ios-package" value="ScreenGuard" />
+      </feature>
+    </config-file>
+    <header-file src="src/ios/ScreenGuard.h" />
+    <source-file src="src/ios/ScreenGuard.m" />
+  </platform>
+</plugin>
