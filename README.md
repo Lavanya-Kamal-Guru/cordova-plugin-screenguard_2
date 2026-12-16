@@ -1,0 +1,1 @@
+# cordova-plugin-screenguard_2
