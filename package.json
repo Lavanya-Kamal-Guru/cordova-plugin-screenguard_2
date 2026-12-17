@@ -1,0 +1,8 @@
+{
+  "name": "cordova-plugin-screenguard",
+  "version": "1.0.1",
+  "cordova": {
+    "id": "cordova-plugin-screenguard",
+    "platforms": ["android", "ios"]
+  }
+}
